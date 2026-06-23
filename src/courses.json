@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "The Art of Pastry",
+    "chef": "Chef Amahle Notwabaza",
+    "price": 1200,
+    "level": "Beginner",
+    "isAvailable": true
+  },
+  {
+    "id": 2,
+    "title": "The Roast & Grill",
+    "chef": "Chef Khanya Mfunda",
+    "price": 2000,
+    "level": "Advanced",
+    "isAvailable": true
+  },
+  {
+    "id": 3,
+    "title": "Traditional Sushi & Sashimi",
+    "chef": "Chef Yanga Mduba",
+    "price": 1500,
+    "level": "Intermediate",
+    "isAvailable": false
+  },
+  {
+    "id": 4,
+    "title": "Gourmet Plant-Based Cooking",
+    "chef": "Chef Ahlumile Totose",
+    "price": 1250,
+    "level": "Beginner",
+    "isAvailable": true
+  }
+]
